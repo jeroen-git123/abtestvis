@@ -5,7 +5,7 @@ from scipy.stats import norm
 
 st.title("Vibecoded A/B Test Visualizer (Relative MDE)")
 
-st.markdown("Let op output is niet gevalideerd:")
+st.markdown("Let op output is niet gevalideerd!")
 
 # --- Number inputs ---
 baseline = st.number_input("Baseline conversion rate (%)", min_value=0.0, max_value=100.0, value=10.0, step=0.1) / 100
